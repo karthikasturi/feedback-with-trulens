@@ -1,0 +1,18 @@
+# LLM Response Monitoring & Feedback Loop using TruLens
+# Core dependencies for the lab
+# Updated: December 2025 - Latest versions from PyPI
+
+# TruLens - LLM observability and evaluation
+trulens-eval>=2.5.1
+trulens-providers-openai>=2.5.1
+
+# OpenAI - LLM provider
+openai>=2.9.0
+
+# Environment variable management
+python-dotenv>=1.2.1
+
+# Optional but recommended for production
+# streamlit>=1.40.0  # For TruLens dashboard
+# pandas>=2.2.0      # Data analysis
+# numpy>=2.2.0       # Numerical computing

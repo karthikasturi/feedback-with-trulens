@@ -1,0 +1,37 @@
+[
+  {
+    "alert_id": "ALERT-001",
+    "description": "High memory usage detected on production web servers",
+    "suspected_cause": "Memory leak in user session management",
+    "cluster": "prod-web-cluster-01",
+    "severity": "critical"
+  },
+  {
+    "alert_id": "ALERT-002",
+    "description": "Database query performance degradation",
+    "suspected_cause": "Missing index on frequently queried table",
+    "cluster": "prod-db-cluster-01",
+    "severity": "high"
+  },
+  {
+    "alert_id": "ALERT-003",
+    "description": "API gateway returning 503 errors intermittently",
+    "suspected_cause": "Backend service connection pool exhaustion",
+    "cluster": "prod-api-gateway-01",
+    "severity": "critical"
+  },
+  {
+    "alert_id": "ALERT-004",
+    "description": "Increased latency in payment processing service",
+    "suspected_cause": "Third-party payment provider response delays",
+    "cluster": "prod-payment-cluster-01",
+    "severity": "medium"
+  },
+  {
+    "alert_id": "ALERT-005",
+    "description": "Cache hit rate dropped below threshold",
+    "suspected_cause": "Recent deployment changed cache key generation logic",
+    "cluster": "prod-cache-cluster-01",
+    "severity": "medium"
+  }
+]
